@@ -1,0 +1,499 @@
+   
+
+
+.boxes{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: space-around;
+    gap: 2px;
+    text-align: center;
+    margin-left: 5px;
+    
+    
+}
+
+
+    
+    
+
+
+#b1{
+    background-color: aqua;
+    border: 1px solid aqua;
+    color: blue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    
+}
+
+#b1:hover{
+    border-radius: 15px;
+    background-color: black;
+    color: white;
+    transform: rotatex(360deg);
+    transition: 2s;
+}
+
+#b2{
+    background-color: rebeccapurple;
+    border: 1px solid rebeccapurple;
+    color: cadetblue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+}
+   #b2:hover{
+    background-color: rgba(206, 120, 21, 0.753);
+    color: rgb(0, 0, 0);
+    transform: translate(100px);
+    transition: 2s;
+    border-radius: 15px;
+
+   }
+
+#b3{
+    border: 1px solid coral;
+    background-color:coral;
+    color: cornflowerblue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+}
+
+  #b3:hover{
+    
+    background-color: chartreuse;
+    color:firebrick ;
+    transform: rotatey(360deg);
+    transition: 2s;
+  }
+
+#b4{
+    border: 1px solid rebeccapurple;
+    background-color: rebeccapurple;
+    color: cadetblue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+}
+
+      #b4:hover{
+    
+        background-color: chartreuse;
+        color: blue;
+        border-color: chocolate;
+        border-radius: 10px;
+        transform: scalex(1.5);
+        transition: 2s;
+
+      }
+
+#b5{
+    border: 1px solid cornflowerblue;
+    background-color: cornflowerblue;
+    color: cyan;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+}
+
+    #b5:hover{
+        background-color: orangered;
+        color:hotpink;
+        border-color: darkorchid;
+        border-radius: 10px;
+        transform: scale(1.5);
+        transition: 2s;
+        
+
+    }
+
+#b6{
+    background-color: chartreuse;
+
+    border-style: double;
+    color:black;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+}
+#b6:hover{
+    border-radius: 15px;
+    background-color: blueviolet;
+    border-color: blue;
+    color:lawngreen;
+
+    
+}
+
+#b7{
+    background-color: maroon;
+    border-style: double;
+    color:midnightblue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-radius: 50%;
+}
+#b7:hover{
+    border-radius: 15px;
+    background-color:hotpink;
+    border-color:honeydew;
+    color:lawngreen;
+
+
+}
+
+#b8{
+    background-color:mediumorchid;
+     border-style: double;
+    color:magenta;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+}
+    #b8:hover{
+        border-radius: 30px;
+        background-color: blue;
+        box-shadow: 10px 5px 5px;
+    }
+
+    #b9{
+    background-color:rgba(255, 187, 0, 0.712);
+    color:rgba(111, 0, 255, 0.767);
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: double;
+    }
+    #b9:hover{
+        background-color: black;
+        color: blue;
+        border-radius: 50px;
+        border:grey;
+    }
+
+ #b10{
+    background-color:limegreen;
+    border-style: double;
+    
+    color:lime;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+
+}
+
+   #b10:hover{
+    background-color: darkslategray;
+    color: darkgrey;
+    border-style: ridge;
+    border-radius: 50px;
+   }
+
+ #b11{
+    background-color:limegreen;
+
+    color:lime;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: ridge;
+ }
+
+   #b11:hover{
+    border-color: blue;
+    box-shadow: 3px 5px 5px 0px;
+    background-color: darkslateblue;
+    border-radius: 20px;
+   }
+
+ #b12{
+    background-color:chocolate ;
+    
+    color:lime;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: ridge;
+ }
+   #b12:hover{
+    border-color: mediumvioletred;
+    background-color: chartreuse;
+    border-radius: 30px;
+    
+
+   }
+
+ #b13{
+    background-color:rosybrown;
+    color:midnightblue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: ridge;
+
+}
+
+#b13:hover{
+    border-style: dotted;
+    border-radius: 30px;
+    background-color:green;
+
+}
+
+#b14{
+    background-color:firebrick;
+    color:floralwhite;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: ridge;
+
+}
+
+#b15{
+    background-color:fuchsia;
+    color:chartreuse;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: ridge;
+
+}
+
+ #b16{
+    background-color:midnightblue;
+    color:violet;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: dashed;
+    
+
+}
+
+  #b17{
+    background-color:tomato;
+    color:turquoise;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: dashed;
+
+}
+
+   #b18{
+    background-color:yellowgreen;
+    color:lime;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+      border-style: dashed;
+
+}
+
+
+     #b19{
+    background-color:goldenrod;
+    color:mediumslateblue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+     border-style: dashed;
+
+
+}
+
+  #b20{
+    background-color:cyan;
+    color:darkgreen;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: dashed;
+
+}
+
+  #b21{
+    background-color:darkolivegreen;
+    color:darkgoldenrod;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: outset;
+
+}
+
+   #b22{
+    background-color:darkmagenta;
+    color:honeydew;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: outset;
+
+}
+
+  #b23{
+    background-color:orangered;
+    color:yellow;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+     border-style: outset;
+
+
+}
+
+   #b24{
+    background-color:yellowgreen;
+    color:lime;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: inset;
+
+
+}
+
+
+     #b25{
+    background-color:cornflowerblue;
+    color:mediumslateblue;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+     border-style: inset;
+
+
+}
+
+  #b26{
+    background-color:cyan;
+    color:darkgreen;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: groove;
+
+}
+
+  #b27{
+    background-color:black;
+    color:red;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+     border-style: groove;
+
+
+}  
+
+  #b28{
+    background-color:dimgray;
+    color:darkslategray;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: groove;
+
+}
+
+  #b29{
+    background-color:midnightblue;
+    color:honeydew;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+    border-style: groove;
+
+
+}
+
+  #b30{
+    background-color:violet;
+    color:coral;
+    height: 160px;
+    width: 60%;
+    padding: 25px;
+    margin: 3px;
+    align-items: center;
+     border-style: groove;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
